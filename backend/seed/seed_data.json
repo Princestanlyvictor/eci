@@ -1,0 +1,111 @@
+{
+  "constituencies": [
+    {
+      "_id": "delhi-central",
+      "name": "Delhi Central",
+      "state": "Delhi",
+      "total_votes": 166000,
+      "last_updated": "2026-05-03T09:00:00Z"
+    },
+    {
+      "_id": "mumbai-south",
+      "name": "Mumbai South",
+      "state": "Maharashtra",
+      "total_votes": 178000,
+      "last_updated": "2026-05-03T09:00:00Z"
+    },
+    {
+      "_id": "lucknow-east",
+      "name": "Lucknow East",
+      "state": "Uttar Pradesh",
+      "total_votes": 186000,
+      "last_updated": "2026-05-03T09:00:00Z"
+    }
+  ],
+  "candidates": [
+    {
+      "_id": "cand-dc-1",
+      "name": "Aarav Mehta",
+      "party": "National Reform Party",
+      "votes": 76000,
+      "status": "leading",
+      "constituency_id": "delhi-central"
+    },
+    {
+      "_id": "cand-dc-2",
+      "name": "Kavya Sharma",
+      "party": "People First Alliance",
+      "votes": 65000,
+      "status": "trailing",
+      "constituency_id": "delhi-central"
+    },
+    {
+      "_id": "cand-dc-3",
+      "name": "Rohan Sethi",
+      "party": "Green India Bloc",
+      "votes": 25000,
+      "status": "trailing",
+      "constituency_id": "delhi-central"
+    },
+    {
+      "_id": "cand-ms-1",
+      "name": "Ishita Rao",
+      "party": "People First Alliance",
+      "votes": 84000,
+      "status": "leading",
+      "constituency_id": "mumbai-south"
+    },
+    {
+      "_id": "cand-ms-2",
+      "name": "Vikram Patil",
+      "party": "National Reform Party",
+      "votes": 71000,
+      "status": "trailing",
+      "constituency_id": "mumbai-south"
+    },
+    {
+      "_id": "cand-ms-3",
+      "name": "Sana Qureshi",
+      "party": "Coastal Progressive Front",
+      "votes": 23000,
+      "status": "trailing",
+      "constituency_id": "mumbai-south"
+    },
+    {
+      "_id": "cand-le-1",
+      "name": "Pranav Tiwari",
+      "party": "National Reform Party",
+      "votes": 93000,
+      "status": "won",
+      "constituency_id": "lucknow-east"
+    },
+    {
+      "_id": "cand-le-2",
+      "name": "Naina Verma",
+      "party": "People First Alliance",
+      "votes": 68000,
+      "status": "lost",
+      "constituency_id": "lucknow-east"
+    },
+    {
+      "_id": "cand-le-3",
+      "name": "Aditya Khan",
+      "party": "Jan Shakti Morcha",
+      "votes": 25000,
+      "status": "lost",
+      "constituency_id": "lucknow-east"
+    }
+  ],
+  "results_summary": {
+    "_id": "national_summary",
+    "total_seats": 3,
+    "won": 1,
+    "leading": 2,
+    "trailing": 0,
+    "party_distribution": {
+      "National Reform Party": 2,
+      "People First Alliance": 1
+    },
+    "last_updated": "2026-05-03T09:00:00Z"
+  }
+}
